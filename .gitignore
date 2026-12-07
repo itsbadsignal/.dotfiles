@@ -1,0 +1,5 @@
+.secrets.env
+.ssh/*
+!.ssh/config
+.config/**/*.key
+.config/**/*token*

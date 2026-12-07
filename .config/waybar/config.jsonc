@@ -1,0 +1,41 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 26,
+  "spacing": 0,
+  "modules-left": ["sway/workspaces", "sway/mode"],
+  "modules-right": ["custom/pomo", "pulseaudio", "network", "battery", "clock"],
+
+  "sway/workspaces": { "disable-scroll": true },
+  "sway/mode": { "format": "{}" },
+
+  "custom/pomo": {
+    "exec": "pomo status 2>/dev/null",
+    "interval": 1,
+    "format": "pomo {}",
+    "tooltip": false
+  },
+  "pulseaudio": {
+    "format": "vol {volume}%",
+    "format-muted": "vol muted",
+    "on-click": "pavucontrol",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  },
+  "network": {
+    "format-wifi": "wifi {essid}",
+    "format-ethernet": "eth {ipaddr}",
+    "format-disconnected": "offline",
+    "tooltip-format": "{ifname} {ipaddr}/{cidr}",
+    "on-click": "alacritty -e nmtui"
+  },
+  "battery": {
+    "states": { "warning": 25, "critical": 10 },
+    "format": "bat {capacity}%",
+    "format-charging": "chg {capacity}%",
+    "format-plugged": "ac {capacity}%"
+  },
+  "clock": {
+    "format": "{:%a %d %b  %H:%M}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  }
+}

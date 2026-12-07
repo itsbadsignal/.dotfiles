@@ -1,0 +1,5 @@
+com.github.tchx84.Flatseal
+com.obsproject.Studio
+md.obsidian.Obsidian
+org.keepassxc.KeePassXC
+org.mozilla.firefox

@@ -1,0 +1,4 @@
+[Service]
+Type=oneshot
+WorkingDirectory=%h/notes
+ExecStart=/usr/bin/bash -c 'git add -A && (git diff --cached --quiet || git commit -m "auto: $(date -Iminutes)") && git pull --rebase && git push'

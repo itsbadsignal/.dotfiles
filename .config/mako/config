@@ -1,0 +1,21 @@
+font=UbuntuMono Nerd Font 12
+background-color=#282828
+text-color=#ebdbb2
+border-color=#d79921
+border-size=2
+border-radius=0
+padding=10
+margin=10
+width=360
+max-visible=5
+default-timeout=5000
+anchor=top-right
+layer=overlay
+
+[urgency=low]
+border-color=#3c3836
+text-color=#a89984
+
+[urgency=high]
+border-color=#cc241d
+default-timeout=0
