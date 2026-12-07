@@ -2,7 +2,10 @@ FROM docker.io/kalilinux/kali-rolling
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update \
   && apt-get install -y --no-install-recommends \
-  kali-linux-headless seclists gdb pwndbg python3-pwntools \
+  kali-linux-headless seclists gdb python3-pwntools curl ca-certificates xz-utils \
   && apt-get clean && rm -rf /var/lib/apt/lists/*
+# pwndbg isn't in Kali's repos: use its official portable installer
+RUN curl --proto '=https' --tlsv1.2 -LsSf https://install.pwndbg.re | sh -s -- -t pwndbg-gdb
+ENV PATH=/root/.local/bin:$PATH
 WORKDIR /work
 CMD ["bash"]
