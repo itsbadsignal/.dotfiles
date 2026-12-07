@@ -1,4 +1,3 @@
-age
 alacritty
 apparmor
 base
@@ -10,10 +9,8 @@ bluez-utils
 brightnessctl
 btop
 btrfs-progs
-chezmoi
 cliphist
 cryptsetup
-distrobox
 eza
 fd
 flatpak
@@ -37,8 +34,10 @@ man-db
 man-pages
 neovim
 networkmanager
+nodejs
 noto-fonts
 noto-fonts-emoji
+npm
 nvidia-container-toolkit
 nvidia-open
 nvidia-prime
@@ -76,7 +75,3 @@ xdg-desktop-portal-gtk
 xdg-desktop-portal-wlr
 yq
 zram-generator
-nodejs
-npm
-python
-go
