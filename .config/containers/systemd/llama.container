@@ -1,0 +1,12 @@
+[Unit]
+Description=llama.cpp server (gpt-oss-20b, CUDA)
+
+[Container]
+Image=ghcr.io/ggml-org/llama.cpp:server-cuda
+AddDevice=nvidia.com/gpu=all
+Volume=%h/models:/models:ro
+PublishPort=127.0.0.1:8080:8080
+Exec=-m /models/gpt-oss-20b-mxfp4.gguf --jinja -c 16384 --n-gpu-layers 999 --n-cpu-moe 20 --host 0.0.0.0 --port 8080
+
+[Service]
+Restart=on-failure
